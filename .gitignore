@@ -1,0 +1,14 @@
+# Ignore environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Ignore model files
+model/*.pkl
+
+# Ignore alerts log
+alerts.csv
+
+# VS Code settings (optional)
+.vscode/

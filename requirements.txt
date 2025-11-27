@@ -1,0 +1,6 @@
+scikit-learn
+pandas
+numpy
+python-dotenv
+nltk
+joblib
